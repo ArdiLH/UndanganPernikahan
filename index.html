@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raka & Anindya — Undangan Pernikahan</title>
+<meta name="description" content="Kami mengundang Anda di hari bahagia kami.">
+<meta property="og:title" content="Undangan Pernikahan Raka & Anindya">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Italiana&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute"><symbol id="bow" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M20 19c-4-7-12-9-14-4s3 8 14 4zM20 19c4-7 12-9 14-4s-3 8-14 4z"/><circle cx="20" cy="19" r="1.6"/><path d="M19 21c-2 5-5 9-8 14M21 21c2 5 5 9 8 14"/></symbol></svg>
+
+<!-- COVER -->
+<div id="cover">
+  <div class="ph kb" data-label="Foto Cover (assets/cover.jpg)"><img src="assets/cover.jpg" alt="" onerror="this.remove()"></div>
+  <div class="cover-in">
+    <small>The Wedding of</small>
+    <div class="script split" data-split>Raka & Anindya</div>
+    <p>Kepada Yth.<br><b id="guest" style="font-weight:500">Tamu Undangan</b></p>
+    <button class="btn" id="open">Buka Undangan</button>
+  </div>
+</div>
+
+<button id="music" aria-label="Putar atau jeda musik">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="15" r="3"/><path d="M10 17V6l10-2v11"/></svg>
+</button>
+
+<div id="petals" aria-hidden="true"></div>
+<main class="page">
+
+  <section class="hero">
+    <div class="ph kb" data-parallax data-label="Foto Prewedding Utama (assets/hero.jpg)"><img src="assets/hero.jpg" alt="Raka dan Anindya" onerror="this.remove()"></div>
+    <div class="hero-text reveal">
+      <small>Kami menikah</small>
+      <div class="script split" data-split>Raka & Anindya</div>
+      <p style="margin-top:10px">Sabtu, 20 Maret 2027</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <p>Dengan penuh syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu di hari bahagia kami.</p>
+    <svg class="bow sway" style="margin-top:24px"><use href="#bow"/></svg>
+  </section>
+
+  <section class="couple reveal" style="padding-top:20px">
+    <div class="grid">
+      <div class="reveal-l">
+        <div class="ph" data-label="Foto Mempelai Pria"><img src="assets/groom.jpg" alt="" onerror="this.remove()"></div>
+        <h3>Raka Pratama</h3>
+        <small>Putra dari Bapak Hendra & Ibu Siti</small>
+      </div>
+      <div class="reveal-r">
+        <div class="ph" data-label="Foto Mempelai Wanita"><img src="assets/bride.jpg" alt="" onerror="this.remove()"></div>
+        <h3>Anindya Putri</h3>
+        <small>Putri dari Bapak Wibowo & Ibu Rahayu</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" style="background:var(--blush)">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="count" id="count" aria-live="off">
+      <div><b id="d">0</b><span>Hari</span></div><div><b id="h">0</b><span>Jam</span></div><div><b id="m">0</b><span>Menit</span></div><div><b id="s">0</b><span>Detik</span></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Tempat & Waktu</h2>
+    <div class="card">
+      <h3>Akad Nikah</h3>
+      <p class="t">Sabtu, 20 Maret 2027<br>08.00 – 10.00 WIB</p>
+    </div>
+    <div class="card">
+      <h3>Resepsi</h3>
+      <p class="t">Sabtu, 20 Maret 2027<br>11.00 – 14.00 WIB</p>
+    </div>
+    <p style="margin-top:22px"><b style="font-weight:500">Gedung Graha Cempaka</b><br>Jl. Merdeka No. 12, Tangerang, Banten</p>
+    <div class="map">
+      <iframe title="Peta lokasi" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Monumen+Nasional+Jakarta&output=embed"></iframe>
+    </div>
+    <a class="btn" id="route" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Monumen+Nasional+Jakarta">Lihat Rute</a>
+  </section>
+
+  <section class="reveal" style="padding-top:20px">
+    <h2>Susunan Acara</h2>
+    <ul class="tl" data-stagger>
+      <li><time>08.00</time><b>Akad nikah</b><span>Janji suci di hadapan keluarga terdekat.</span></li>
+      <li><time>11.00</time><b>Resepsi</b><span>Menyambut tamu dengan jamuan dan kebersamaan.</span></li>
+      <li><time>13.00</time><b>Foto bersama</b><span>Mengabadikan momen bersama keluarga dan sahabat.</span></li>
+      <li><time>14.00</time><b>Penutup</b><span>Terima kasih atas doa dan kehadiran Anda.</span></li>
+    </ul>
+  </section>
+
+  <section class="reveal" style="background:var(--blush)">
+    <h2>Galeri</h2>
+    <p>Potongan cerita kami.</p>
+    <div class="gal" data-stagger>
+      <div class="ph" data-label="Foto 1"><img src="assets/gallery-1.jpg" alt="" onerror="this.remove()"></div>
+      <div class="ph" data-label="Foto 2"><img src="assets/gallery-2.jpg" alt="" onerror="this.remove()"></div>
+      <div class="ph" data-label="Foto 3"><img src="assets/gallery-3.jpg" alt="" onerror="this.remove()"></div>
+      <div class="ph" data-label="Foto 4"><img src="assets/gallery-4.jpg" alt="" onerror="this.remove()"></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Dress Code</h2>
+    <p>Mohon kenakan busana dengan nuansa warna berikut agar hari bahagia kami semakin harmonis.</p>
+    <div class="swatches" data-stagger><i style="background:#d8bfa8"></i><i style="background:#b89477"></i><i style="background:#8a6f5a"></i><i style="background:#5e4636"></i><i style="background:#efe3d3"></i></div>
+    <svg class="bow sway"><use href="#bow"/></svg>
+  </section>
+
+  <section class="reveal" style="background:var(--blush)">
+    <h2>Hadiah Pernikahan</h2>
+    <p>Kehadiran Anda adalah hadiah terbaik. Bila ingin berbagi tanda kasih, dapat melalui:</p>
+    <div class="bank" style="margin-top:22px">
+      <b>Bank BCA</b>
+      <div class="no" id="no1">1234567890</div>
+      <small>a.n. Raka Pratama</small>
+      <button class="btn ghost" data-copy="no1">Salin Nomor</button>
+    </div>
+    <div class="bank">
+      <b>QRIS</b>
+      <div class="ph qr" data-label="QR Code (assets/qris.png)"><img src="assets/qris.png" alt="QR pembayaran" onerror="this.remove()"></div>
+      <small>Pindai dengan aplikasi bank atau e-wallet</small>
+    </div>
+    <div class="bank">
+      <b>Alamat Kado</b>
+      <small style="margin:6px 0 0">Jl. Melati No. 5, Tangerang<br>a.n. Anindya Putri</small>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Konfirmasi Kehadiran</h2>
+    <p>Mohon konfirmasi kehadiran Anda sebelum 10 Maret 2027.</p>
+    <form id="rsvp">
+      <div><label for="nm">Nama</label><input id="nm" required></div>
+      <div><label for="at">Kehadiran</label>
+        <select id="at"><option>Hadir</option><option>Tidak hadir</option></select></div>
+      <div><label for="gs">Jumlah tamu</label><input id="gs" type="number" min="1" max="5" value="1"></div>
+      <div><label for="ms">Ucapan & doa</label><textarea id="ms"></textarea></div>
+      <button class="btn" type="submit">Kirim via WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Merupakan kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.</p>
+    <div class="script">Raka & Anindya</div>
+    <small>Dengan cinta, kami sekeluarga.</small>
+  </footer>
+</main>
+
+<audio id="bgm" loop preload="none" src="assets/music.mp3"></audio>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
